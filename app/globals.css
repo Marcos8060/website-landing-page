@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   Design tokens — taken 1:1 from the Stitch export (design/code.html)
+------------------------------------------------------------------- */
+@theme {
+  /* Colors */
+  --color-ivory: #f7f1e8;
+  --color-deep-wine: #5a1f2b;
+  --color-champagne-gold: #c9a96e;
+  --color-terracotta: #b8664a;
+  --color-charcoal: #2b2522;
+  --color-gold-text: #745a27;
+
+  --color-primary: #5a1f2b;
+  --color-on-primary: #f7f1e8;
+  --color-on-primary-container: #3b0714;
+  --color-secondary: #c9a96e;
+  --color-secondary-container: #ffefd6;
+  --color-tertiary: #b8664a;
+  --color-surface: #f7f1e8;
+  --color-surface-container-low: #faeee9;
+  --color-surface-container: #ece0db;
+  --color-on-surface: #2b2522;
+  --color-on-surface-variant: #655d59;
+  --color-outline: #857374;
+  --color-outline-variant: #c9a96e;
+
+  /* Fonts (CSS variables injected by next/font in app/layout.tsx) */
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-headline: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-script: var(--font-pinyon), "Pinyon Script", cursive;
+  --font-body: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  --font-label: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  --font-sans: var(--font-manrope), "Manrope", system-ui, sans-serif;
+
+  /* Type scale */
+  --text-display-xl: 72px;
+  --text-display-xl--line-height: 76px;
+  --text-display-xl--letter-spacing: -1.5px;
+  --text-display-xl--font-weight: 500;
+  --text-display-xl-mobile: 32px;
+  --text-display-xl-mobile--line-height: 36px;
+  --text-display-xl-mobile--letter-spacing: -0.5px;
+  --text-display-xl-mobile--font-weight: 500;
+  --text-display-lg: 56px;
+  --text-display-lg--line-height: 62px;
+  --text-display-lg--letter-spacing: -1px;
+  --text-display-lg--font-weight: 500;
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.5px;
+  --text-display-lg-mobile--font-weight: 500;
+  --text-display-md: 44px;
+  --text-display-md--line-height: 50px;
+  --text-display-md--letter-spacing: -0.75px;
+  --text-display-md--font-weight: 500;
+  --text-display-md-mobile: 28px;
+  --text-display-md-mobile--line-height: 34px;
+  --text-display-md-mobile--letter-spacing: -0.25px;
+  --text-display-md-mobile--font-weight: 500;
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 42px;
+  --text-headline-lg--letter-spacing: -0.5px;
+  --text-headline-lg--font-weight: 600;
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: -0.25px;
+  --text-headline-lg-mobile--font-weight: 600;
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 34px;
+  --text-headline-md--letter-spacing: -0.25px;
+  --text-headline-md--font-weight: 600;
+  --text-headline-sm: 22px;
+  --text-headline-sm--line-height: 28px;
+  --text-headline-sm--font-weight: 600;
+  --text-script-lg: 44px;
+  --text-script-lg--line-height: 52px;
+  --text-script-lg-mobile: 30px;
+  --text-script-lg-mobile--line-height: 36px;
+  --text-script-md: 28px;
+  --text-script-md--line-height: 34px;
+  --text-title-lg: 20px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--font-weight: 600;
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0.1px;
+  --text-title-md--font-weight: 600;
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 30px;
+  --text-body-md: 15px;
+  --text-body-md--line-height: 24px;
+  --text-body-md--letter-spacing: 0.1px;
+  --text-body-sm: 13px;
+  --text-body-sm--line-height: 20px;
+  --text-body-sm--letter-spacing: 0.15px;
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.5px;
+  --text-label-lg--font-weight: 600;
+  --text-label-md: 12px;
+  --text-label-md--line-height: 16px;
+  --text-label-md--letter-spacing: 1.5px;
+  --text-label-md--font-weight: 600;
+  --text-label-sm: 11px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 1.5px;
+  --text-label-sm--font-weight: 600;
+
+  /* Spacing */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section-sm: 64px;
+  --spacing-section-lg: 96px;
+  --spacing-page-margin: 24px;
+
+  /* Radii */
+  --radius-sm: 4px;
+  --radius: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+  }
+  ::selection {
+    @apply bg-primary text-on-primary;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+/* Reduced motion: reveals are simply visible, no fade or slide */
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Without JS, never hide content */
+@media (scripting: none) {
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Lightbox fade (native <dialog>) */
+.lightbox {
+  opacity: 0;
+  transition:
+    opacity 300ms var(--ease-editorial),
+    display 300ms allow-discrete,
+    overlay 300ms allow-discrete;
+}
+.lightbox[open] {
+  opacity: 1;
+}
+@starting-style {
+  .lightbox[open] {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .lightbox {
+    transition: none;
+  }
+}
+
+/* Subtle editorial film grain */
+.film-grain {
+  background-image: radial-gradient(rgba(43, 37, 34, 0.08) 1px, transparent 0);
+  background-size: 3px 3px;
+}

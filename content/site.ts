@@ -1,0 +1,40 @@
+// Site-wide facts: names, date, venue, hero and footer copy.
+
+export const site = {
+  title: "Roselyda & Marcos — 20 · 12 · 2026",
+  description:
+    "The wedding story of Roselyda & Marcos. 20 December 2026, Mwangaza SDA Church, Komarock, Nairobi. A story only God could write.",
+
+  couple: {
+    groom: "Marcos",
+    bride: "Roselyda",
+    monogram: "R & M",
+  },
+
+  // TODO: confirm ceremony time. The countdown counts down to this moment (Africa/Nairobi, UTC+3).
+  weddingDateISO: "2026-12-20T10:00:00+03:00",
+  dateShort: "20 · 12 · 2026",
+  location: "Nairobi · Kenya",
+
+  hero: {
+    kicker: "The Wedding Story Of",
+    tagline: "A story only God could write.",
+    scrollCue: "Scroll Slowly",
+    photo: {
+      name: "hero",
+      alt: "Rozzy laughing with her arms outstretched as Marcos holds her from behind on a balcony",
+      // Faces sit ~30% down the frame; keeps them in view on wide desktop crops.
+      position: "50% 30%",
+    },
+  },
+
+  scripture: {
+    text: "Commit to the Lord whatever you do, and He will establish your plans.",
+    reference: "Proverbs 16:3",
+  },
+
+  footer: {
+    thanks: "Thank you for walking this journey with us",
+    hashtag: "#RozzyAndMarcos2026", // TODO: confirm hashtag
+  },
+} as const;
