@@ -41,23 +41,25 @@ export const faithfulness = {
 export const theDay = {
   kicker: "Join Us",
   title: "The Wedding Day",
-  eventLabel: "The Ceremony",
-  venue: "Mwangaza SDA Church",
-  where: "Komarock, Nairobi · Sunday, 20 December 2026",
-  details: [
-    { label: "Time", value: "10:00 AM EAT" }, // TODO: confirm (also update site.weddingDateISO)
-    { label: "Dress Code", value: "Formal · Deep Wine, Gold & Earth Tones" }, // TODO: confirm
-  ],
-  mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Seventh+Day+Adventist+Mwangaza&destination_place_id=ChIJ6xNvcngVLxgR7ogRPEksV00",
+  date: "Sunday · 20 December 2026",
+  dressCode: { label: "Dress Code:", value: "Formal · Deep Wine, Gold & Earth Tones" }, // TODO: confirm
   mapLabel: "Get Directions",
-  reception: {
-    eventLabel: "The Reception",
-    venue: "SOS Technical Training Institute",
-    where: "Buruburu, Nairobi",
-    // TODO: add a reception time here if wanted, e.g. where: "Buruburu, Nairobi · From 2:00 PM"
-    mapUrl: "https://www.google.com/maps/dir/?api=1&destination=SOS+Technical+Training+Institute&destination_place_id=ChIJraP_QfATLxgRGOy1pdcs3uQ",
-    mapLabel: "Get Directions",
-  },
+  venues: [
+    {
+      label: "The Ceremony",
+      venue: "Mwangaza SDA Church",
+      where: "Komarock, Nairobi",
+      note: "10:00 AM EAT", // TODO: confirm (also update site.weddingDateISO)
+      mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Seventh+Day+Adventist+Mwangaza&destination_place_id=ChIJ6xNvcngVLxgR7ogRPEksV00",
+    },
+    {
+      label: "The Reception",
+      venue: "SOS Technical Training Institute",
+      where: "Buruburu, Nairobi",
+      note: "Follows Ceremony",
+      mapUrl: "https://www.google.com/maps/dir/?api=1&destination=SOS+Technical+Training+Institute&destination_place_id=ChIJraP_QfATLxgRGOy1pdcs3uQ",
+    },
+  ],
 };
 
 export const galleryIntro = {
