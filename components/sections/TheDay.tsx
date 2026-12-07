@@ -24,13 +24,13 @@ export function TheDay() {
           </dl>
 
           <div className="pt-2">
-            <MapLink href={theDay.mapUrl} label={theDay.mapLabel} />
+            <MapLink href={theDay.mapUrl} label={theDay.mapLabel} place={theDay.venue} />
           </div>
 
           <div className="mt-4 flex flex-col gap-6 border-t border-outline-variant/40 pt-8">
             <EventHeader label={reception.eventLabel} venue={reception.venue} where={reception.where} bordered={false} />
             <div>
-              <MapLink href={reception.mapUrl} label={reception.mapLabel} />
+              <MapLink href={reception.mapUrl} label={reception.mapLabel} place={reception.venue} />
             </div>
           </div>
         </article>
@@ -49,7 +49,7 @@ function EventHeader({ label, venue, where, bordered = true }: { label: string; 
   );
 }
 
-function MapLink({ href, label }: { href: string; label: string }) {
+function MapLink({ href, label, place }: { href: string; label: string; place: string }) {
   return (
     <a
       href={href}
@@ -59,7 +59,7 @@ function MapLink({ href, label }: { href: string; label: string }) {
     >
       <PinIcon className="h-[18px] w-[18px]" />
       {label}
-      <span className="sr-only"> (opens Google Maps in a new tab)</span>
+      <span className="sr-only"> to {place} (opens Google Maps in a new tab)</span>
     </a>
   );
 }

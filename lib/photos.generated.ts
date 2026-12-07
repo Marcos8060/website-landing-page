@@ -102,6 +102,60 @@ export const photoMeta = {
     "height": 4032,
     "blurDataURL": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdLwAByoZwFOmZnO8bq1AA/gTxT+GaNKbZuWD45D1pstPtQG0p1ekCvefOlWZ0UuPhCxAmQJObV5IusCOSU6LuXGgIUsFE92nRORB6b+TMgiUdC4PthIe3kIKhmvbiM5+LgAA="
   },
+  "gallery-17": {
+    "src": "/photos/gallery-17.jpg",
+    "width": 2400,
+    "height": 3600,
+    "blurDataURL": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwDhRwLivl6N8zLHTx5yoIAAD81OujaNpxPHyoz8W2m/cebH6YHVTG5GCK1lgGgxkv8nzZPBHRCWbepTMG6KL+aQ3Fk91MR+qdpaNGiHc6TSLhyh+kwRGvxUAs+pRYmmWWPk3QX9z1d1rdU1zE0c8cDfQpVUtDxPofTXJ6EWpVfJhxX5+zdTS7wtVrtJR73fRc+Vq3wAA="
+  },
+  "gallery-18": {
+    "src": "/photos/gallery-18.jpg",
+    "width": 2794,
+    "height": 4080,
+    "blurDataURL": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACwAwCdASoQABcAPu1iqU2ppaOiMAgBMB2JbACdAA7c6mBuldYzIAD3mXoxbklKAyh9BeptgYrOP1jkd6B77D1Dqlr3+MoR4R3S9PDh25OYhQuvBPQMlFOkiyj9ouvvKw92xNDsyifHcv6z8OQ7RwAA"
+  },
+  "gallery-19": {
+    "src": "/photos/gallery-19.jpg",
+    "width": 4032,
+    "height": 3024,
+    "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAwAA4BaJZACdAC67JrJkS4AAP4jZ4ffnqLFNrQNnaZOw5TyVhfyR8tFziM9h/Vsb1g1uD19U/MQn6QRYhOHjZQeflilTzeVsSmIrgOj7n+qT6PTLOmpcZdOAAAA"
+  },
+  "gallery-20": {
+    "src": "/photos/gallery-20.jpg",
+    "width": 3024,
+    "height": 4032,
+    "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JYgCdMoCgQArME7pxKOYpd+HYAP3Og5qBK28DAIaXgB7R4j3h/yDinE2Q/UyMXG5pRrkZ4D7Yr1CHKuvd9VfdJtHD6SfTWXAXsUQl0OJ89q/Iiysg5m2M8S15jjQDmyPaVyzTpM4qfHFb6DM5Ec1NvgAAAA=="
+  },
+  "gallery-21": {
+    "src": "/photos/gallery-21.jpg",
+    "width": 2400,
+    "height": 3600,
+    "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbAC7ACLrIwx7mQWLsVXZ8AD+yZ4yotLVlTFDrsfVL24hIkmLGAbMIogYesrzKgU7K0FhCTq/H6G/OsRdlF7I63ZEDaBsHmXdr4qqXmHv4ifFDW+GEJXYLbMVs8FRxF4ynB9eIsfEVAkHQGSfCjISx2d7n7YdcKmb94AzXYMWBkQuwpufmqy0CJjlVnlBaFgp/iUfuhTRc8AA"
+  },
+  "gallery-22": {
+    "src": "/photos/gallery-22.jpg",
+    "width": 4000,
+    "height": 3000,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAwAA4BaJbACdACv1LX6HgAA/sJpMvwEUDMMjPa6NK1TRpANaOAsUFMr3ysT8n1xVO8vV4FvL2Sc3GVoy0jLzXWAwhlzLVskKW/3gCAAAA=="
+  },
+  "gallery-23": {
+    "src": "/photos/gallery-23.jpg",
+    "width": 2448,
+    "height": 3264,
+    "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAABQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JaACdMoMsdEwJrUppE+lxnSVEAP7o7nBAquXcUIZq8DEqUWnDx9iqGcLkT8TKkxWCbj4Eymi59E/xOYtgt/hy+XWFnSL3H1djBiC/k9rwdwRs7X6BsMW3u/+671UyRugYlK6JtysXVXF9w9X8tKlsoZiTSzm4zcBtjBfikPr/8Ga/SY/U7oITBJQ7UoAA"
+  },
+  "gallery-24": {
+    "src": "/photos/gallery-24.jpg",
+    "width": 3024,
+    "height": 4032,
+    "blurDataURL": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAABQBACdASoQABUAPu1iqU2ppaOiMAgBMB2JQBdg7wDZMlCBxyU5CLug3RYAAP7s2o3xqOPN5pkaHxvBAVnAyTEVeYW0VyV9nLR4giG3m2aKG3b1hQyPgNLRljRRRQAza8QTG1z1MEgf6h8vBEFMRBiOikeQV2NlacbF715CW/nt5XNmBrbs/gWxvHW+bEiCKRb14AAA"
+  },
+  "gallery-25": {
+    "src": "/photos/gallery-25.jpg",
+    "width": 3024,
+    "height": 4032,
+    "blurDataURL": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAAAwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JZACsH8ACvUv/jwu7tFFonAAA/gS4z2ItVAOBs+VEtrowjifKJfNZqx/ba/AM10V1Xq8gIfOVYuUrYI198h895Zd4gC6KhvVwj4mSanQHR5seBLg18lU1JoEuOMvhK41bR511nBsmxdOYXsuVWRN4kahRvJ30z7uagPk8ZEAAAA=="
+  },
   "hero": {
     "src": "/photos/hero.jpg",
     "width": 2400,
@@ -140,21 +194,21 @@ export const photoMeta = {
   },
   "rozzy-portrait": {
     "src": "/photos/rozzy-portrait.jpg",
-    "width": 2400,
-    "height": 3600,
-    "blurDataURL": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbACdMoRwDhRwLivl6N8zLHTx5yoIAAD81OujaNpxPHyoz8W2m/cebH6YHVTG5GCK1lgGgxkv8nzZPBHRCWbepTMG6KL+aQ3Fk91MR+qdpaNGiHc6TSLhyh+kwRGvxUAs+pRYmmWWPk3QX9z1d1rdU1zE0c8cDfQpVUtDxPofTXJ6EWpVfJhxX5+zdTS7wtVrtJR73fRc+Vq3wAA="
+    "width": 3024,
+    "height": 4032,
+    "blurDataURL": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JaACdABIf3k+Glc7XFQAA/dJGuXDv+KQefs9x27PmaTb/MYeW0KsrUz76N24FkzfN49JI4ZHIQhWv9rsSjP0952FGd36cqOJ9hSnZBapfOvzUqWBjRzgs5Vuo4CkwAny3PqygNmPyWBczLlYpcbw8yAA="
   },
   "story-01": {
     "src": "/photos/story-01.jpg",
-    "width": 2400,
-    "height": 3600,
-    "blurDataURL": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAQBACdASoQABgAPu1iqU2ppaOiMAgBMB2JbAC7ACLrIwx7mQWLsVXZ8AD+yZ4yotLVlTFDrsfVL24hIkmLGAbMIogYesrzKgU7K0FhCTq/H6G/OsRdlF7I63ZEDaBsHmXdr4qqXmHv4ifFDW+GEJXYLbMVs8FRxF4ynB9eIsfEVAkHQGSfCjISx2d7n7YdcKmb94AzXYMWBkQuwpufmqy0CJjlVnlBaFgp/iUfuhTRc8AA"
+    "width": 3060,
+    "height": 4080,
+    "blurDataURL": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZgC/OCGZ1Uov5ATkCn4AAP6Usf7WNQMJ9f0u12xS2SkrZJHAQA5CHdzA3MWH+LMhjZOByTl5IPbhgpgh1kw44OBLAmpHbIMK8wvoVLshML8zOMVrMr8M6GgAAA=="
   },
   "story-02": {
     "src": "/photos/story-02.jpg",
-    "width": 4000,
-    "height": 3000,
-    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAQCdASoQAAwAA4BaJbACdACv1LX6HgAA/sJpMvwEUDMMjPa6NK1TRpANaOAsUFMr3ysT8n1xVO8vV4FvL2Sc3GVoy0jLzXWAwhlzLVskKW/3gCAAAA=="
+    "width": 3024,
+    "height": 4032,
+    "blurDataURL": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZAAAWIXSl+n/nfAA/o+aFyb0l2/BpMmtA0NlQkry/1raXzAWRnKVsdtf9fZlnXCp9I7ux/K3VyceHuLZz7fpthMu30j/9/5VwDtX3lGu4AAA"
   },
   "story-03": {
     "src": "/photos/story-03.jpg",

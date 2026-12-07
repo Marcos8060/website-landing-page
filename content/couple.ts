@@ -23,9 +23,8 @@ export const couple: [Person, Person] = [
     bio: "Professional negotiator. Which explains why it took Marcos so many words to close the deal.",
     photo: {
       name: "rozzy-portrait",
-      alt: "Roselyda “Rozzy” Ayoo in a red dress, smiling on a garden lawn",
-      position: "50% 20%",
-      zoom: 1.6, // full-length shot: zoom in to a waist-up portrait like the design
+      alt: "Roselyda “Rozzy” Ayoo smiling warmly in a black cardigan, sunlit town softly blurred behind her",
+      position: "50% 35%",
     },
   },
   {

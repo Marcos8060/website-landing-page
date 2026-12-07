@@ -48,15 +48,15 @@ export const theDay = {
     { label: "Time", value: "10:00 AM EAT" }, // TODO: confirm (also update site.weddingDateISO)
     { label: "Dress Code", value: "Formal · Deep Wine, Gold & Earth Tones" }, // TODO: confirm
   ],
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=Mwangaza+SDA+Church+Komarock+Nairobi",
-  mapLabel: "Open Venue Map",
+  mapUrl: "https://www.google.com/maps/dir/?api=1&destination=Seventh+Day+Adventist+Mwangaza&destination_place_id=ChIJ6xNvcngVLxgR7ogRPEksV00",
+  mapLabel: "Get Directions",
   reception: {
     eventLabel: "The Reception",
     venue: "SOS Technical Training Institute",
     where: "Buruburu, Nairobi",
     // TODO: add a reception time here if wanted, e.g. where: "Buruburu, Nairobi · From 2:00 PM"
-    mapUrl: "https://www.google.com/maps/search/?api=1&query=SOS+Technical+Training+Institute+Buruburu+Nairobi",
-    mapLabel: "Open Reception Map",
+    mapUrl: "https://www.google.com/maps/dir/?api=1&destination=SOS+Technical+Training+Institute&destination_place_id=ChIJraP_QfATLxgRGOy1pdcs3uQ",
+    mapLabel: "Get Directions",
   },
 };
 
@@ -83,4 +83,13 @@ export const gallery: (Photo & { aspect: string })[] = [
   { name: "gallery-15", aspect: "2/3", position: "50% 55%", alt: "Rozzy in a red dress standing on a quiet road lined with tea fields and tall trees" },
   { name: "gallery-13", aspect: "4/5", position: "50% 40%", alt: "Rozzy hugging a bouquet of pink roses as Marcos stands close beside her in the restaurant" },
   { name: "gallery-16", aspect: "3/4", position: "50% 55%", alt: "Rozzy posing with her hands on her hips at the roadside, green tea fields stretching behind her" },
+  { name: "gallery-18", aspect: "2/3", position: "50% 60%", alt: "Rozzy in a burgundy ruffled gown standing on a sunny lawn in front of a brick building" },
+  { name: "gallery-19", aspect: "4/3", position: "50% 50%", alt: "Rozzy and Marcos smiling in a selfie, Marcos in a pink shirt and tie" },
+  { name: "gallery-17", aspect: "3/4", position: "50% 40%", alt: "Rozzy in a red dress with sheer sleeves, hand on her hip, smiling on a garden lawn" },
+  { name: "gallery-20", aspect: "4/5", position: "50% 45%", alt: "Marcos and Rozzy standing arm in arm on a wide green lawn at golden hour" },
+  { name: "gallery-24", aspect: "3/4", position: "50% 45%", alt: "Rozzy in her Master Guide uniform, posing with a playful smile in the afternoon sun" },
+  { name: "gallery-22", aspect: "4/3", position: "28% 50%", alt: "Rozzy and Marcos smiling at a café table by a window overlooking a busy city street" },
+  { name: "gallery-25", aspect: "4/5", position: "50% 35%", alt: "Rozzy in a white top, hand on her hip, smiling on a sunny lawn" },
+  { name: "gallery-21", aspect: "2/3", position: "50% 50%", alt: "Rozzy in a red dress smiling in the foreground while Marcos watches from further down the garden path" },
+  { name: "gallery-23", aspect: "4/5", position: "50% 30%", alt: "Close-up selfie of Rozzy beaming in her Master Guide uniform and yellow scarf" },
 ];

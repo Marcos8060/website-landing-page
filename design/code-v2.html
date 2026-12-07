@@ -1,0 +1,919 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marcos &amp; Roselyda — 20 · 12 · 2026</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'ivory': '#F7F1E8',
+        'deep-wine': '#5A1F2B',
+        'champagne-gold': '#C9A96E',
+        'terracotta': '#B8664A',
+        'charcoal': '#2B2522',
+        'gold-text': '#745A27',
+        'primary': '#5A1F2B',
+        'on-primary': '#F7F1E8',
+        'primary-container': '#FFD9DD',
+        'on-primary-container': '#3B0714',
+        'secondary': '#C9A96E',
+        'on-secondary': '#261900',
+        'secondary-container': '#FFEFD6',
+        'on-secondary-container': '#412D00',
+        'tertiary': '#B8664A',
+        'on-tertiary': '#260800',
+        'tertiary-container': '#FFEDE8',
+        'on-tertiary-container': '#581D07',
+        'surface': '#F7F1E8',
+        'surface-container-low': '#FAEEE9',
+        'surface-container': '#ECE0DB',
+        'surface-container-high': '#E2D5CE',
+        'on-surface': '#2B2522',
+        'on-surface-variant': '#655D59',
+        'outline': '#857374',
+        'outline-variant': '#C9A96E',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '20px',
+        'arch': '9999px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '64px',
+        'section-lg': '96px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'script': ['"Pinyon Script"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Manrope"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-xl': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '500' }],
+        'display-xl-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-lg': ['44px', { lineHeight: '52px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'script-md': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'editorial-reveal': '600ms',
+        'image-zoom': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'editorial-reveal': '0ms',
+        'image-zoom': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'editorial-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'image-zoom': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Manrope:wght@400;500;600;700&amp;family=Pinyon+Script&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    /* Subtle editorial film-grain overlay */
+    .film-grain {
+      background-image: radial-gradient(rgba(43, 37, 34, 0.08) 1px, transparent 0);
+      background-size: 3px 3px;
+    }
+
+    /* Editorial reveal animation (visible by default for static canvas rendering) */
+    .reveal-section {
+      opacity: 1;
+      transform: none;
+      transition: opacity 600ms cubic-bezier(0.22, 1, 0.36, 1), transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary relative overflow-x-hidden">
+
+  <!-- Subtle film-grain paper texture -->
+  <div class="film-grain pointer-events-none fixed inset-0 z-50 opacity-30" aria-hidden="true"></div>
+
+  <main class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- =========================================================
+         1. HERO SECTION
+    ========================================================== -->
+    <header class="relative min-h-[1024px] w-full flex flex-col justify-between overflow-hidden bg-charcoal text-on-primary" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <!-- Full-bleed portrait photo -->
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2Nh3NfmAv2us5Ju51nSxtsaSn1Rq4MR_6uYdhT_F9H9YxrYYNAgvEhUPn0dum9-KG7SIcayUqjnsIhOjLcurpCss5UbxOGn7SA2YjODWm0TVZ-IoJWYpbXPLt4D_iFSW8UvKAZZBE9EbSoC1pWLmV7uoeBLadISEzEWjvLtsq6K0WOpxls9KcC_VT-79Q2VCWkgIORTIdsjWYGTRDFaAgjDzM4Levpiuq-GtKVajlQKztCsA" alt="Marcos and Roselyda standing together in golden hour light" class="absolute inset-0 w-full h-full object-cover object-center">
+
+      <!-- Dark warm gradient overlay for editorial contrast -->
+      <div class="absolute inset-0 bg-gradient-to-b from-charcoal/85 via-deep-wine/75 to-charcoal/95" aria-hidden="true"></div>
+
+      <!-- Subtle Luo-inspired geometric gold corner ornaments -->
+      <svg class="pointer-events-none absolute top-6 left-6 w-14 h-14 text-secondary opacity-70 hidden sm:block" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M2 48V2H48" stroke="currentColor" stroke-width="1"></path>
+        <path d="M10 36V10H36" stroke="currentColor" stroke-width="0.75"></path>
+        <path d="M2 2L18 18" stroke="currentColor" stroke-width="0.75"></path>
+        <polygon points="18,14 22,18 18,22 14,18" stroke="currentColor" stroke-width="0.75"></polygon>
+      </svg>
+      <svg class="pointer-events-none absolute top-6 right-6 w-14 h-14 text-secondary opacity-70 hidden sm:block" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M62 48V2H16" stroke="currentColor" stroke-width="1"></path>
+        <path d="M54 36V10H28" stroke="currentColor" stroke-width="0.75"></path>
+        <path d="M62 2L46 18" stroke="currentColor" stroke-width="0.75"></path>
+        <polygon points="46,14 50,18 46,22 42,18" stroke="currentColor" stroke-width="0.75"></polygon>
+      </svg>
+
+      <!-- Top editorial masthead bar -->
+      <div class="relative z-10 w-full max-w-6xl mx-auto px-gutter-lg pt-8 flex items-center justify-between">
+        <span class="font-label text-label-md text-on-primary uppercase tracking-widest" data-design-text-token="label-md">
+          Nairobi · Kenya
+        </span>
+        <span class="font-script text-script-md text-on-primary" data-design-text-token="script-md">
+          M &amp; R
+        </span>
+        <span class="font-label text-label-md text-on-primary uppercase tracking-widest tabular-nums" data-design-text-token="label-md">
+          20 · 12 · 2026
+        </span>
+      </div>
+
+      <!-- Centerpiece title & story line -->
+      <div class="relative z-10 w-full max-w-5xl mx-auto px-gutter-lg my-auto py-12 text-center flex flex-col items-center gap-6">
+        <p class="font-label text-label-md text-on-primary uppercase tracking-widest" data-design-text-token="label-md">
+          The Wedding Story Of
+        </p>
+
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-xl" class="font-display text-display-xl-mobile sm:text-display-lg md:text-display-xl text-on-primary text-balance leading-none">
+          Marcos <span class="font-script text-script-lg-mobile md:text-script-lg text-secondary-container font-normal px-1">&amp;</span> Roselyda
+        </h1>
+
+        <p class="font-display italic text-headline-sm text-on-primary max-w-xl text-pretty" data-design-text-token="headline-sm">
+          A story only God could write.
+        </p>
+
+        <!-- Live Countdown -->
+        <div id="wedding-countdown" class="mt-4 pt-6 border-t border-secondary/45 grid grid-cols-4 gap-4 sm:gap-8 max-w-lg w-full" aria-label="Countdown to 20 December 2026">
+          <div class="flex flex-col items-center gap-1">
+            <span id="cd-days" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-primary tabular-nums" data-design-text-token="headline-lg">00</span>
+            <span class="font-label text-label-sm text-on-primary uppercase tracking-widest" data-design-text-token="label-sm">Days</span>
+          </div>
+          <div class="flex flex-col items-center gap-1">
+            <span id="cd-hours" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-primary tabular-nums" data-design-text-token="headline-lg">00</span>
+            <span class="font-label text-label-sm text-on-primary uppercase tracking-widest" data-design-text-token="label-sm">Hours</span>
+          </div>
+          <div class="flex flex-col items-center gap-1">
+            <span id="cd-mins" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-primary tabular-nums" data-design-text-token="headline-lg">00</span>
+            <span class="font-label text-label-sm text-on-primary uppercase tracking-widest" data-design-text-token="label-sm">Mins</span>
+          </div>
+          <div class="flex flex-col items-center gap-1">
+            <span id="cd-secs" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-primary tabular-nums" data-design-text-token="headline-lg">00</span>
+            <span class="font-label text-label-sm text-on-primary uppercase tracking-widest" data-design-text-token="label-sm">Secs</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Cue -->
+      <div class="relative z-10 pb-8 flex flex-col items-center gap-3">
+        <a href="#scripture" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Scroll to Scripture" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-secondary/60 text-on-primary transition-colors duration-state-change ease-state-change hover:bg-secondary/20 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">south</span>
+        </a>
+        <span class="font-label text-label-sm text-on-primary/80 uppercase tracking-widest" data-design-text-token="label-sm">
+          Scroll Slowly
+        </span>
+      </div>
+    </header>
+
+    <!-- =========================================================
+         2. SCRIPTURE BAND
+    ========================================================== -->
+    <section id="scripture" class="py-section-sm md:py-section-lg px-gutter-lg bg-surface text-center reveal-section">
+      <div class="max-w-3xl mx-auto flex flex-col items-center gap-8">
+        <!-- Luo-inspired geometric gold divider (top) -->
+        <svg class="w-40 h-6 text-secondary" viewBox="0 0 160 24" fill="none" aria-hidden="true">
+          <line x1="0" y1="12" x2="58" y2="12" stroke="currentColor" stroke-width="0.9"></line>
+          <polygon points="80,3 89,12 80,21 71,12" stroke="currentColor" stroke-width="1"></polygon>
+          <polygon points="80,7 85,12 80,17 75,12" stroke="currentColor" stroke-width="0.75"></polygon>
+          <line x1="102" y1="12" x2="160" y2="12" stroke="currentColor" stroke-width="0.9"></line>
+        </svg>
+
+        <blockquote class="flex flex-col items-center gap-4">
+          <p class="font-display italic text-display-md-mobile md:text-display-md text-on-surface text-balance leading-snug" data-design-text-token="display-md">
+            “Commit to the Lord whatever you do, and He will establish your plans.”
+          </p>
+          <footer class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+            Proverbs 16:3
+          </footer>
+        </blockquote>
+
+        <!-- Luo-inspired geometric gold divider (bottom) -->
+        <svg class="w-40 h-6 text-secondary" viewBox="0 0 160 24" fill="none" aria-hidden="true">
+          <line x1="0" y1="12" x2="58" y2="12" stroke="currentColor" stroke-width="0.9"></line>
+          <polygon points="80,3 89,12 80,21 71,12" stroke="currentColor" stroke-width="1"></polygon>
+          <polygon points="80,7 85,12 80,17 75,12" stroke="currentColor" stroke-width="0.75"></polygon>
+          <line x1="102" y1="12" x2="160" y2="12" stroke="currentColor" stroke-width="0.9"></line>
+        </svg>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. OUR STORY (7 CHAPTERS TIMELINE)
+    ========================================================== -->
+    <section id="our-story" class="py-section-sm md:py-section-lg px-gutter-lg bg-surface-container-low/60 border-y border-outline-variant/25">
+      <div class="max-w-5xl mx-auto">
+        <!-- Section Heading -->
+        <div class="text-center max-w-2xl mx-auto mb-16 flex flex-col items-center gap-3 reveal-section">
+          <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+            How It Unfolded
+          </span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+            Our Story, in Seven Chapters
+          </h2>
+          <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+            Seven small miracles, a few questionable detours, and one undeniable thread of grace.
+          </p>
+        </div>
+
+        <!-- Timeline Container -->
+        <div id="story-timeline" class="relative">
+          <!-- Static background hairline -->
+          <div class="absolute left-4 md:left-1/2 top-0 bottom-0 w-px bg-outline-variant/25 md:-translate-x-1/2" aria-hidden="true"></div>
+
+          <!-- Scroll-drawn active gold line -->
+          <div id="timeline-progress-line" class="absolute left-4 md:left-1/2 top-0 w-px bg-secondary md:-translate-x-1/2 transition-none" style="height: 0%;" aria-hidden="true"></div>
+
+          <div class="flex flex-col gap-16 md:gap-24">
+
+            <!-- Chapter 01 (Left text, Right arched photo) -->
+            <article class="relative grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center pl-12 md:pl-0 reveal-section">
+              <div class="absolute left-4 md:left-1/2 top-2 md:top-1/2 w-3 h-3 rounded-full bg-surface border-2 border-secondary -translate-x-1/2 md:-translate-y-1/2 z-10" aria-hidden="true"></div>
+              <div class="md:col-span-5 md:text-right flex flex-col gap-3">
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Chapter 01</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  The Sabbath Glance
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  It started with a polite “Happy Sabbath” after service that lingered two seconds longer than church protocol required. Neither of us admitted it, of course, so we both pretended we were just looking for our Bibles.
+                </p>
+              </div>
+              <div class="hidden md:block md:col-span-2"></div>
+              <div class="md:col-span-5">
+                <div class="overflow-hidden rounded-t-full border border-outline-variant/40 bg-surface p-2 max-w-xs mx-auto md:mx-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_goqn0ITY9fb6Upop-f26RxSrZx58qDzuENmVFEmW5L_7nxsVLGhxvtJ7EUl0CtQbYvcKbrL_-dM_T6BYxCdWDWh7V9GLWvpKEot9FZpvHM9o6wUot_2C7vg8kglFyc_n1Z6jNFG8QCpc_n9rkB4A7R97WrWpHX5KNAwJ76LQDqBJwTcfGbkAwOr68QJXsXs_HgUcW6PVcMMP1Zkn4qKlVy4-bSJLcW9RRz-hv9VVgSPerIk" alt="Two artisanal lattes and a Bible on a sunlit wooden table" class="w-full aspect-[3/4] object-cover rounded-t-full">
+                </div>
+              </div>
+            </article>
+
+            <!-- Chapter 02 (Right text only) -->
+            <article class="relative grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center pl-12 md:pl-0 reveal-section">
+              <div class="absolute left-4 md:left-1/2 top-2 md:top-1/2 w-3 h-3 rounded-full bg-surface border-2 border-secondary -translate-x-1/2 md:-translate-y-1/2 z-10" aria-hidden="true"></div>
+              <div class="hidden md:block md:col-span-7"></div>
+              <div class="md:col-span-5 flex flex-col gap-3">
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Chapter 02</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  A Bug in the Algorithm
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Marcos, who writes code for a living, suddenly forgot how to send a simple text message without drafting it three times. Rozzy, a procurement pro, evaluated his opening line with quiet suspicion—and still replied in four minutes.
+                </p>
+              </div>
+            </article>
+
+            <!-- Chapter 03 (Left arched photo, Right text) -->
+            <article class="relative grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center pl-12 md:pl-0 reveal-section">
+              <div class="absolute left-4 md:left-1/2 top-2 md:top-1/2 w-3 h-3 rounded-full bg-surface border-2 border-secondary -translate-x-1/2 md:-translate-y-1/2 z-10" aria-hidden="true"></div>
+              <div class="md:col-span-5 order-2 md:order-1">
+                <div class="overflow-hidden rounded-t-full border border-outline-variant/40 bg-surface p-2 max-w-xs mx-auto md:ml-auto md:mr-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrClGWuQ-9eu1wmSJHjhe8gfQjUpx1kY8f7KL-oxrJSkld7Mi5LphuA25UdB1_xSnHQ5WLYFpX4A_aA_RDwCwJVldZMt9n4BXm8gD5nUbYd28B7tcfx6NppYnIM5SjpgW2BI5yO49_VHJpiH_evdJKWbA1s70pdUoKtCG6OYrwGrmjXZi_k6Ot0YSXZYUPpaBjuhmuRbhjs8wrXAG7grr-JdzD1SSKxbtQApIHU8-mDGR8m8HqM" alt="Marcos and Rozzy laughing together on a scenic Kenyan highland overlook" class="w-full aspect-[3/4] object-cover rounded-t-full">
+                </div>
+              </div>
+              <div class="hidden md:block md:col-span-2 md:order-2"></div>
+              <div class="md:col-span-5 order-1 md:order-3 flex flex-col gap-3">
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Chapter 03</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  The Four-Hour “Quick Coffee”
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  What was supposed to be a forty-minute catch-up turned into four hours of nonstop laughter, two cold cups of spiced chai, and the waitress politely stacking chairs around us.
+                </p>
+              </div>
+            </article>
+
+            <!-- Chapter 04 (Left text only) -->
+            <article class="relative grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center pl-12 md:pl-0 reveal-section">
+              <div class="absolute left-4 md:left-1/2 top-2 md:top-1/2 w-3 h-3 rounded-full bg-surface border-2 border-secondary -translate-x-1/2 md:-translate-y-1/2 z-10" aria-hidden="true"></div>
+              <div class="md:col-span-5 md:text-right flex flex-col gap-3">
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Chapter 04</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  Prayer &amp; Peace
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Somewhere between shared devotionals and honest conversations about the future, the butterflies settled into something deeper: a quiet, unmistakable peace that felt like coming home.
+                </p>
+              </div>
+              <div class="hidden md:block md:col-span-7"></div>
+            </article>
+
+            <!-- Chapter 05 (Left text, Right arched photo) -->
+            <article class="relative grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center pl-12 md:pl-0 reveal-section">
+              <div class="absolute left-4 md:left-1/2 top-2 md:top-1/2 w-3 h-3 rounded-full bg-surface border-2 border-secondary -translate-x-1/2 md:-translate-y-1/2 z-10" aria-hidden="true"></div>
+              <div class="md:col-span-5 md:text-right flex flex-col gap-3">
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Chapter 05</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  Meeting the Families
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Marcos rehearsed his greetings in the mirror; Rozzy simply smiled and let her warmth do the talking. By the end of lunch, both mothers were already trading recipes and wedding seating ideas.
+                </p>
+              </div>
+              <div class="hidden md:block md:col-span-2"></div>
+              <div class="md:col-span-5">
+                <div class="overflow-hidden rounded-t-full border border-outline-variant/40 bg-surface p-2 max-w-xs mx-auto md:mx-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7HOl63P-kDM9YXsgsHHHMZJGldjp1cGdRF09SAjfkRP67SxkNrwnduhLwWaKnb1pF0unTZb5Zs3lfUEUq79czqHAzFQHbYJGVR3sTHmAsJyxgRA69a5nhtK9VrWBOlq5LCahDqjJMcekCzHroqPa_7PVNFvBDD198CnJ4FEJ4XnsaxJvWf5cTx00AnhwFjPBmlgMKggR8QRVKCZZrPTDVEXGB-NKLAS0ydmZmk2on7m_QhUc" alt="Marcos and Rozzy walking hand in hand down a sunlit tree-lined path" class="w-full aspect-[3/4] object-cover rounded-t-full">
+                </div>
+              </div>
+            </article>
+
+            <!-- Chapter 06 (Right text only) -->
+            <article class="relative grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center pl-12 md:pl-0 reveal-section">
+              <div class="absolute left-4 md:left-1/2 top-2 md:top-1/2 w-3 h-3 rounded-full bg-surface border-2 border-secondary -translate-x-1/2 md:-translate-y-1/2 z-10" aria-hidden="true"></div>
+              <div class="hidden md:block md:col-span-7"></div>
+              <div class="md:col-span-5 flex flex-col gap-3">
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Chapter 06</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  The Secret Violinist
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Pulling off a surprise against a procurement officer is nearly impossible—Rozzy notices every invoice and calendar gap. Yet with a few white lies about “a work dinner,” the ring, the violinist, and the cake waited in the garden.
+                </p>
+              </div>
+            </article>
+
+            <!-- Chapter 07 (Left text only) -->
+            <article class="relative grid grid-cols-1 md:grid-cols-12 gap-8 md:gap-12 items-center pl-12 md:pl-0 reveal-section">
+              <div class="absolute left-4 md:left-1/2 top-2 md:top-1/2 w-3.5 h-3.5 rounded-full bg-primary border-2 border-secondary -translate-x-1/2 md:-translate-y-1/2 z-10" aria-hidden="true"></div>
+              <div class="md:col-span-5 md:text-right flex flex-col gap-3">
+                <span class="font-label text-label-md text-tertiary uppercase tracking-widest" data-design-text-token="label-md">Chapter 07</span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                  20 · 12 · 2026
+                </h3>
+                <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Now we stand at the threshold of forever at Mwangaza SDA Church. All that is missing is you, your warmest smile, and a little joyful dancing before the sun sets on Komarock.
+                </p>
+              </div>
+              <div class="hidden md:block md:col-span-7"></div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. MEET THE COUPLE
+    ========================================================== -->
+    <section id="couple" class="py-section-sm md:py-section-lg px-gutter-lg bg-surface reveal-section">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-16 flex flex-col items-center gap-3">
+          <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+            The Groom &amp; The Bride
+          </span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">
+            Meet the Couple
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 items-start">
+          <!-- Marcos -->
+          <div class="flex flex-col items-center text-center gap-5">
+            <div class="w-full max-w-sm overflow-hidden rounded-t-full border border-outline-variant/50 p-2.5 bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPck7ex5LerIzynN7uiDrehslSCs8P603npWSgV3EfSCjgZTYOYSBtEyaMkF9uDzRYpFUKslkKMhQDzDZucae1Fc6gu-sMKcc0whiNgWos-JkV703wf4nC7gCX57k0fhBkNSkkhYv1BqjpdIcqVBmRH2Hu_nxFJDwu0-TU-RPjCsXnqYUI52i6LMfcLjfFO2uCi6H2y5wKnzvkVWM8luNMjgp_sIrQSlgpIyNV1r1wMRbrTX2kC0d2PA" alt="Portrait of Marcos" class="w-full aspect-[3/4] object-cover rounded-t-full">
+            </div>
+            <div class="flex flex-col items-center gap-1.5 mt-1">
+              <h3 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Marcos
+              </h3>
+              <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+                Software Engineer
+              </span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-md">
+              Debugs production servers at midnight without blinking, yet still panics when Rozzy says “we need to talk.”
+            </p>
+          </div>
+
+          <!-- Roselyda -->
+          <div class="flex flex-col items-center text-center gap-5 md:mt-12">
+            <div class="w-full max-w-sm overflow-hidden rounded-t-full border border-outline-variant/50 p-2.5 bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDjbSobkOhV4R-IrubWRoDdBG3GkIzyRzqHESaE2yxq4d__xFL5HETVa73rytfPralJF0QYdhGmSyu__rtGP0m8E_VlmsfewktarJ6u771Rnn-vhq1ntC4Ik_wmg-whPHztmQ5saaOjkCOBoeEfJkxf6IHt6aMT33ZNLisRpcaKktsY6IxxHR9JA2bZ96XzPB7V-5wYcn3Wt7Jxz0sasu8j9t3omu3bRndGhBT-7QsEPGt68rqDpENg" alt="Portrait of Roselyda" class="w-full aspect-[3/4] object-cover rounded-t-full">
+            </div>
+            <div class="flex flex-col items-center gap-1.5 mt-1">
+              <h3 class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface" data-design-text-token="headline-lg">
+                Roselyda <span class="font-script text-script-md text-tertiary font-normal">“Rozzy”</span>
+              </h3>
+              <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+                Procurement Officer
+              </span>
+            </div>
+            <p class="font-body text-body-md text-on-surface-variant max-w-xs text-pretty" data-design-text-token="body-md">
+              Can negotiate any vendor down to the last shilling—except Marcos’s habit of leaving guitar picks everywhere.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. FAVORITE MOMENTS (SPLIT LAYOUT, 3 CARDS EACH)
+    ========================================================== -->
+    <section id="moments" class="py-section-sm md:py-section-lg px-gutter-lg bg-surface-container-low/60 border-y border-outline-variant/25 reveal-section">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-14 flex flex-col items-center gap-3">
+          <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+            He Said · She Said
+          </span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">
+            Favorite Moments
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14">
+          <!-- Left Column: Marcos remembers... -->
+          <div class="flex flex-col gap-6">
+            <h3 class="font-display italic text-headline-md text-primary border-b border-outline-variant/40 pb-3" data-design-text-token="headline-md">
+              Marcos remembers…
+            </h3>
+
+            <!-- Card 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant/50 rounded-md p-8 flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-4">
+                <span class="font-display text-display-lg text-gold-text leading-none" aria-hidden="true">“</span>
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Moment 01</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  She arrived fifteen minutes early to our first date, pretended she wasn’t nervous, and then ordered the most complicated herbal tea on the menu.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant/50 rounded-md p-8 flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-4">
+                <span class="font-display text-display-lg text-gold-text leading-none" aria-hidden="true">“</span>
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Moment 02</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  Watching her quietly pray before every big decision—and realizing I wanted to stand beside that faith for the rest of my life.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant/50 rounded-md p-8 flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-4">
+                <span class="font-display text-display-lg text-gold-text leading-none" aria-hidden="true">“</span>
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Moment 03</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  The way she audited my proposal playlist two weeks before I even proposed—thankfully without noticing the violinist’s cue.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Right Column: Rozzy remembers... -->
+          <div class="flex flex-col gap-6">
+            <h3 class="font-display italic text-headline-md text-primary border-b border-outline-variant/40 pb-3" data-design-text-token="headline-md">
+              Rozzy remembers…
+            </h3>
+
+            <!-- Card 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant/50 rounded-md p-8 flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-4">
+                <span class="font-display text-display-lg text-gold-text leading-none" aria-hidden="true">“</span>
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Moment 01</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  He brought a backup umbrella in Nairobi sunshine “just in case,” and then it actually poured twenty minutes later. I knew he was a planner.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant/50 rounded-md p-8 flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-4">
+                <span class="font-display text-display-lg text-gold-text leading-none" aria-hidden="true">“</span>
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Moment 02</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  The Sabbath afternoon he sang off-key in the car just to make me laugh after a brutal week at work. It worked instantly.
+                </p>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container-low border border-outline-variant/50 rounded-md p-8 flex flex-col gap-4">
+              <header class="flex items-center justify-between gap-4">
+                <span class="font-display text-display-lg text-gold-text leading-none" aria-hidden="true">“</span>
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">Moment 03</span>
+              </header>
+              <div>
+                <p class="font-body text-body-md text-on-surface text-pretty" data-design-text-token="body-md">
+                  Hearing the violin in the garden and seeing his hands shake slightly as he knelt—suddenly every spreadsheet in my head went silent.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. THE PROPOSAL HIGHLIGHT
+    ========================================================== -->
+    <section id="proposal" class="py-section-sm md:py-section-lg px-gutter-lg bg-surface reveal-section">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <!-- Headline & editorial copy -->
+          <div class="lg:col-span-5 flex flex-col gap-5">
+            <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+              The Proposal
+            </span>
+            <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface text-balance" data-design-text-token="display-lg">
+              She said yes <span class="italic text-primary">(obviously).</span>
+            </h2>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Candlelight beneath Nairobi’s evening sky, a solo violinist tucked behind the palms, an ivory cake waiting in the wings, and a question that took zero seconds to answer.
+            </p>
+          </div>
+
+          <!-- 3-photo asymmetric collage: violinist, cake, the moment -->
+          <div class="lg:col-span-7 grid grid-cols-12 gap-4 items-end">
+            <div class="col-span-5 overflow-hidden rounded-t-full border border-outline-variant/40 p-1.5 bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD4HSN-6E-GCOODCpaDtdXGtgBoNrNkVBr7FLptks8ajqfz4xyIRoGmpESuHwmRJ3XZR8KYIBqlL9rHwHQYgJe_PgYUJjwC_kv8uPKitBFWhXlDZsbY4T5FgJ3nGYZkBk5Qcv9tWiGPM9_7KYYk-03GEqs5z4MDXzAd1t7eSZ7rTO1Ik1w6KsIj8DutDbVJ-J4ybVCm-0aHxH1CwMexxybyADogIj-u6vF2d3BCWM0Ac6UvD41l6nKCYt1KJw" alt="Violinist playing in a candlelit garden at twilight" class="w-full aspect-[3/4] object-cover rounded-t-full">
+            </div>
+            <div class="col-span-7 flex flex-col gap-4">
+              <div class="overflow-hidden rounded-md border border-outline-variant/40 p-1.5 bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB4ZYwiCtpV8UBt_zXfOTsS8Cmr2cTU95QzFD392l4PdYzajrFJOyjXF-t_iTZjByB-x6Q_WP-jlpzLfbTcHLG--cS4RGmB4NbZjQLEn9Dhedcro7h6ugtKXV3nxU2htYPS-aevA7-Gc7ZLHV5jieSM55CR1F3q2pr9KVbKbaTWDafm5wuYx2-Q3dOFYtOsaeISvoUWg_i4WY2eAxveoMN3mNw0b4yMwuuFAOExp4lfeoi_wK7VU3xb" alt="Marcos kneeling to propose to Roselyda in a candlelit garden" class="w-full aspect-[4/3] object-cover rounded-sm">
+              </div>
+              <div class="w-2/3 ml-auto overflow-hidden rounded-md border border-outline-variant/40 p-1.5 bg-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrApoBdd95Wav3ASeC-0LSHDew2_kZLqzKTSCLj48AH5kIviL2Yh_F34TsD2yEdogWKqlHDsS36N7xnREKDHQqeRtEPRUhNt5_yN9Y4T4bWma2j2HXCzFGD6UTSh9Z96kE5vLMnhHzcKfFHzcTNeUo-qwzL4tqHJV8eG4FaYHFsyyZ5gBKdIE2BzNW6zxsFGnHQlq_YZhmz_QQngMk1tLDEY7y8ZU4vqMfRhP2snq6n12H8QIjIuBQ" alt="Minimalist ivory celebration cake with gold leaf" class="w-full aspect-square object-cover rounded-sm">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. FAITHFULNESS (DEEP WINE BAND)
+    ========================================================== -->
+    <section id="faithfulness" class="relative py-section-sm md:py-section-lg px-gutter-lg bg-primary text-on-primary text-center overflow-hidden reveal-section">
+      <!-- Subtle Luo-inspired gold geometric corner strokes -->
+      <svg class="pointer-events-none absolute top-6 left-6 w-12 h-12 text-secondary/50 hidden md:block" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M2 36V2H36" stroke="currentColor" stroke-width="1"></path>
+        <polygon points="14,10 18,14 14,18 10,14" stroke="currentColor" stroke-width="0.75"></polygon>
+      </svg>
+      <svg class="pointer-events-none absolute bottom-6 right-6 w-12 h-12 text-secondary/50 hidden md:block" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+        <path d="M46 12V46H12" stroke="currentColor" stroke-width="1"></path>
+        <polygon points="34,30 38,34 34,38 30,34" stroke="currentColor" stroke-width="0.75"></polygon>
+      </svg>
+
+      <div class="max-w-2xl mx-auto flex flex-col items-center gap-6">
+        <span class="font-label text-label-md text-secondary uppercase tracking-widest" data-design-text-token="label-md">
+          Our Testimony
+        </span>
+        <h2 class="font-display text-display-md-mobile md:text-display-md text-on-primary text-balance" data-design-text-token="display-md">
+          He Has Been Faithful
+        </h2>
+        <p class="font-body text-body-lg text-on-primary/90 text-pretty" data-design-text-token="body-lg">
+          Looking back, every closed door, every delayed season, and every quiet prayer was God gently clearing the path for us to find each other. We are not arriving at the altar on our own strength—we are arriving in gratitude to the One who authored every page.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. THE DAY (EVENT CARD)
+    ========================================================== -->
+    <section id="the-day" class="py-section-sm md:py-section-lg px-gutter-lg bg-surface reveal-section">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-12 flex flex-col items-center gap-2">
+          <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+            Join Us
+          </span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">
+            The Wedding Day
+          </h2>
+        </div>
+
+        <!-- Luxury Double-Framed Invitation & Directions Suite -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="relative bg-surface-container-low border border-outline-variant rounded-md p-3 md:p-4">
+          <div class="relative border border-outline-variant/45 rounded-sm p-6 sm:p-10 md:p-12 flex flex-col gap-10">
+            <!-- Subtle Luo-inspired geometric gold corner accents -->
+            <svg class="pointer-events-none absolute top-3 left-3 w-7 h-7 text-secondary" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M2 22V2H22" stroke="currentColor" stroke-width="1"></path>
+              <polygon points="10,7 13,10 10,13 7,10" stroke="currentColor" stroke-width="0.75"></polygon>
+            </svg>
+            <svg class="pointer-events-none absolute top-3 right-3 w-7 h-7 text-secondary" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M30 22V2H10" stroke="currentColor" stroke-width="1"></path>
+              <polygon points="22,7 25,10 22,13 19,10" stroke="currentColor" stroke-width="0.75"></polygon>
+            </svg>
+            <svg class="pointer-events-none absolute bottom-3 left-3 w-7 h-7 text-secondary" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M2 10V30H22" stroke="currentColor" stroke-width="1"></path>
+              <polygon points="10,19 13,22 10,25 7,22" stroke="currentColor" stroke-width="0.75"></polygon>
+            </svg>
+            <svg class="pointer-events-none absolute bottom-3 right-3 w-7 h-7 text-secondary" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M30 10V30H10" stroke="currentColor" stroke-width="1"></path>
+              <polygon points="22,19 25,22 22,25 19,22" stroke="currentColor" stroke-width="0.75"></polygon>
+            </svg>
+
+            <!-- Top Shared Date & Dress Code Banner -->
+            <header class="text-center border-b border-outline-variant/35 pb-8 flex flex-col items-center gap-3">
+              <span class="font-label text-label-md text-gold-text uppercase tracking-widest tabular-nums" data-design-text-token="label-md">
+                Sunday · 20 December 2026
+              </span>
+              <p class="font-body text-body-md text-on-surface-variant" data-design-text-token="body-md">
+                Dress Code: <span class="text-on-surface font-medium">Formal · Deep Wine, Gold &amp; Earth Tones</span>
+              </p>
+            </header>
+
+            <!-- Two-Column Venue Spread: Ceremony & Reception -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-0 items-stretch">
+              <!-- Column 1: The Ceremony -->
+              <div class="flex flex-col items-center text-center md:pr-10 md:border-r md:border-outline-variant/35 gap-4">
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+                  01 · The Ceremony
+                </span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                  Mwangaza SDA Church
+                </h3>
+                <div class="flex flex-col gap-1 text-on-surface-variant">
+                  <p class="font-body text-body-md" data-design-text-token="body-md">
+                    Komarock, Nairobi
+                  </p>
+                  <p class="font-label text-label-md text-primary uppercase tracking-widest tabular-nums" data-design-text-token="label-md">
+                    10:00 AM EAT
+                  </p>
+                </div>
+                <div class="pt-4 mt-auto w-full sm:w-auto">
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query=Mwangaza+SDA+Church+Komarock+Nairobi" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-sm bg-primary text-on-primary font-label text-label-lg tracking-wider uppercase transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="label-lg">Get Directions</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Column 2: The Reception -->
+              <div class="flex flex-col items-center text-center md:pl-10 pt-8 md:pt-0 border-t md:border-t-0 border-outline-variant/35 gap-4">
+                <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+                  02 · The Reception
+                </span>
+                <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">
+                  SOS Technical Training Institute
+                </h3>
+                <div class="flex flex-col gap-1 text-on-surface-variant">
+                  <p class="font-body text-body-md" data-design-text-token="body-md">
+                    Buruburu, Nairobi
+                  </p>
+                  <p class="font-label text-label-md text-primary uppercase tracking-widest" data-design-text-token="label-md">
+                    Follows Ceremony
+                  </p>
+                </div>
+                <div class="pt-4 mt-auto w-full sm:w-auto">
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query=SOS+Technical+Training+Institute+Buruburu+Nairobi" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-sm bg-primary text-on-primary font-label text-label-lg tracking-wider uppercase transition-colors duration-state-change ease-state-change hover:bg-on-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary">
+                    <span class="material-symbols-outlined text-title-md" aria-hidden="true">location_on</span>
+                    <span data-design-text-token="label-lg">Get Directions</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. PHOTO GALLERY (8 PHOTOS MASONRY GRID)
+    ========================================================== -->
+    <section id="gallery" class="py-section-sm md:py-section-lg px-gutter-lg bg-surface-container-low/60 border-t border-outline-variant/25 reveal-section">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-xl mx-auto mb-14 flex flex-col items-center gap-3">
+          <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+            Frames of Us
+          </span>
+          <h2 class="font-display text-display-lg-mobile md:text-display-lg text-on-surface" data-design-text-token="display-lg">
+            The Gallery
+          </h2>
+        </div>
+
+        <!-- 8-photo responsive masonry layout -->
+        <div class="columns-1 sm:columns-2 lg:columns-3 gap-5 space-y-5">
+          <figure class="break-inside-avoid overflow-hidden rounded-md border border-outline-variant/35 bg-surface p-1.5 group">
+            <div class="overflow-hidden rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCw43xev9nhcA6av-12CW44lWTSzBiv0ArA1bMdaF2z8uaXSKCeih-PLx0h2ByVF_ydUVRBe7ml_4ygTbXsvSlQDAoQ4Q5r4XmosC_oFO7OWysCInuAw1OYdu77rudG8YLDt4W8PvqOjQRRPVQym_Ew4-SHyE2ilYXa3qjJKULN9YKNk0Lhw8ozGzCcgcD6Bps_GkSCO9nJ3IN_1XbQ1ypc61pRwLkyRpHj7ys3Wwx0sbWk" alt="Marcos and Rozzy laughing beneath acacia trees at golden hour" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+          </figure>
+
+          <figure class="break-inside-avoid overflow-hidden rounded-md border border-outline-variant/35 bg-surface p-1.5 group">
+            <div class="overflow-hidden rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXXGoHwhMgf3P4xKWvk2gXNbok9uQyEX-CU2pd5fdGHX-558SCqbDCr1CZgH8vHLdbyRzc5PZT4BdknH9oRMaDcTXX7KstAGViO9-nASA15cQE95xX5qgbS709KiLtwt5VDEl0F3ri256OQvK9elBspl7RvzE2g_HJAqWxXcEw5TlYh5iZvxMtXqd21Th2oiuXntUijKvK__PzeZDTYFQs2SbtcemzZqkuryQfm4urJvnj" alt="Close-up of Marcos and Rozzy holding hands showing the engagement ring" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+          </figure>
+
+          <figure class="break-inside-avoid overflow-hidden rounded-md border border-outline-variant/35 bg-surface p-1.5 group">
+            <div class="overflow-hidden rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCyaBb_KPEpL5VWHDbcbror3pQWE039dZH5BZQ_lfkzkyBKF-e8MJFLfEz1PLAIVvObOGiyEZtRAItZKKP7cvXtllaetbQfUx2uB6ID0KFBP1IOc4N4KK8Oj9k2X5CaF60ZzlV4iWlVYKWqvBvaZctraGmzevK40-3htvcnJBJqm-lFmYj8TqdxY0ZdV9SFCMDW_E2HccYDZ1k81a-vBa-T9dqV0WrUWIKkD9dP4Us1xbBu" alt="Marcos and Rozzy slow dancing in a sunlit stone courtyard" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+          </figure>
+
+          <figure class="break-inside-avoid overflow-hidden rounded-md border border-outline-variant/35 bg-surface p-1.5 group">
+            <div class="overflow-hidden rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA--mWB7lcEM07qtntzXcfbWGk5tCeO8fNKGs3uTJbPSaGIj3VGU6IRP6F6OeGlHYJsrPCiS3IphBA1eWIOPL2HzHsNbWon6sZOLwMYdwIV0SC4IbwskJCkwKhz5y1PTZg6O_v6MAo-xdDahtmM4ryuzlgVd3frSyWtmcpbJaru-L46GbAgC1tQeD8vR4SEmiGKGOawPy08AEDfpF5EX9TiuJeRvutC4ReRZ67vgGUd448" alt="Marcos and Rozzy walking past sandstone archways" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+          </figure>
+
+          <figure class="break-inside-avoid overflow-hidden rounded-md border border-outline-variant/35 bg-surface p-1.5 group">
+            <div class="overflow-hidden rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrArAm4vJOaceK50pzfAvOBKnHI5EQ4svgD0BwCXkVgBfPyR10NPT8-guTc_pBqbpjB8Z5Mdqar93YkikONLB16YumLL_enygZjN7qBs0wK3l6t-uZprG2MBElcT_60ImuITZ0qQj2qKAF8VS1v53lSY3eE20MvMvarBy-yj2CHD5xvm5zN53Q3tkC5aqDJ_e8xGCzTsrX-5VZytbhAUmybBPpehDZ6mj5SmPVbe3k4Xv2o" alt="Intimate portrait of Marcos and Rozzy forehead to forehead" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+          </figure>
+
+          <figure class="break-inside-avoid overflow-hidden rounded-md border border-outline-variant/35 bg-surface p-1.5 group">
+            <div class="overflow-hidden rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCbw7k9g9VjBzsk-mu1cMB6lXXN1VyC-bHtYgUt7Ht2h2SwxXzYw4agTcZRNYQMzcIwNUWSLgnuY7pp5IY8GmC6_4QjRjlQuvfRAVlQhN86fGXkWRbUCUPOlXheyCGpXeZlOEDo3VvEOpwOEZrhXCVFd1YD7xJdyxQUCvSAEYU416EyFWLiGqfDucSveHZTnLKfn6M1AGSYcgTovlmsTCaXU8ypZR3ajQA0llsayDAnsQg" alt="Marcos and Rozzy seated in a sunlit conservatory" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+          </figure>
+
+          <figure class="break-inside-avoid overflow-hidden rounded-md border border-outline-variant/35 bg-surface p-1.5 group">
+            <div class="overflow-hidden rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBFWnXtub2r_zcndUGarNfKBLLJFJS2VyIt3T20C2iXgMND0JZwNLNTxlYjc1pwGy6fB8uL9yX4zEHM2F5ln-eu0zfIDhK09h0_Huw4lRJsdH2a9CM5hU0I78j9UHZFb5V8aS_tMkZ9ipuYwrGOnsEvakxo80mGiMxnt7GpiLwLJAyLmsJPHKkqgEiEtSe_ZYFhw-_P4z7gvjGUHYDkd8v9rNEbn8FU_8FanYhDP6VvHGyf" alt="Marcos and Rozzy strolling through botanical gardens" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+          </figure>
+
+          <figure class="break-inside-avoid overflow-hidden rounded-md border border-outline-variant/35 bg-surface p-1.5 group">
+            <div class="overflow-hidden rounded-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBIUGg24xJNEWeAbBjEB33cuw9kVNZDYeemYG96lbkzhu8pNwuDGIhwbtqGAPAEidItsCXi4WuUWqje73NUveLXDSJWTsZr1oevBzcBCZS7J2rmVcVdQXTOPTUdPQqNKg3gkZ0-pTaK9gOerqSkhOyIIBL0oni6lzvz6fHbBK1uNehKh8nConqJFf6IJ5YlJ9g4cdBTZLRAivCN46FHDF5iczPBI2CnEhNGVkREu2x-3g7t" alt="Marcos and Rozzy clinking sparkling glasses at twilight" class="w-full h-auto object-cover transition-transform duration-image-zoom ease-image-zoom group-hover:scale-105">
+            </div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         10. FOOTER
+    ========================================================== -->
+    <footer class="py-section-sm md:py-section-lg px-gutter-lg bg-surface text-center border-t border-outline-variant/30">
+      <div class="max-w-xl mx-auto flex flex-col items-center gap-6">
+        <p class="font-display italic text-headline-md md:text-headline-lg text-on-surface text-balance" data-design-text-token="headline-md">
+          Thank you for walking this journey with us
+        </p>
+
+        <!-- Monogram M & R inside Luo-inspired geometric gold ornament -->
+        <div class="relative inline-flex items-center justify-center w-28 h-28" aria-label="Marcos and Roselyda Monogram">
+          <svg class="absolute inset-0 w-full h-full text-secondary" viewBox="0 0 112 112" fill="none" aria-hidden="true">
+            <polygon points="56,4 108,56 56,108 4,56" stroke="currentColor" stroke-width="1"></polygon>
+            <polygon points="56,14 98,56 56,98 14,56" stroke="currentColor" stroke-width="0.75"></polygon>
+            <circle cx="56" cy="4" r="2" fill="currentColor"></circle>
+            <circle cx="108" cy="56" r="2" fill="currentColor"></circle>
+            <circle cx="56" cy="108" r="2" fill="currentColor"></circle>
+            <circle cx="4" cy="56" r="2" fill="currentColor"></circle>
+          </svg>
+          <span class="font-script text-script-md text-primary" data-design-text-token="script-md">
+            M &amp; R
+          </span>
+        </div>
+
+        <span class="font-label text-label-md text-gold-text uppercase tracking-widest" data-design-text-token="label-md">
+          #MarcosAndRozzy2026
+        </span>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Inline interactivity: Live Countdown, Scroll-drawn Timeline Line, Reveal Observer -->
+  <script>
+    (function () {
+      // 1. Live Wedding Countdown (20 Dec 2026, 10:00 AM EAT / UTC+3)
+      var targetDate = new Date('2026-12-20T10:00:00+03:00').getTime();
+      var daysEl = document.getElementById('cd-days');
+      var hoursEl = document.getElementById('cd-hours');
+      var minsEl = document.getElementById('cd-mins');
+      var secsEl = document.getElementById('cd-secs');
+
+      function pad(n) {
+        return n < 10 ? '0' + n : String(n);
+      }
+
+      function updateCountdown() {
+        var now = Date.now();
+        var diff = Math.max(0, targetDate - now);
+        var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+        var hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+        var mins = Math.floor((diff / (1000 * 60)) % 60);
+        var secs = Math.floor((diff / 1000) % 60);
+
+        if (daysEl) daysEl.textContent = pad(days);
+        if (hoursEl) hoursEl.textContent = pad(hours);
+        if (minsEl) minsEl.textContent = pad(mins);
+        if (secsEl) secsEl.textContent = pad(secs);
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      // 2. Scroll-drawn gold timeline line
+      var timelineEl = document.getElementById('story-timeline');
+      var progressLine = document.getElementById('timeline-progress-line');
+
+      function updateTimelineProgress() {
+        if (!timelineEl || !progressLine) return;
+        var rect = timelineEl.getBoundingClientRect();
+        var windowH = window.innerHeight || document.documentElement.clientHeight;
+        var start = windowH * 0.75;
+        var total = rect.height;
+        if (total <= 0) return;
+        var scrolled = start - rect.top;
+        var pct = Math.max(0, Math.min(100, (scrolled / total) * 100));
+        progressLine.style.height = pct.toFixed(2) + '%';
+      }
+
+      window.addEventListener('scroll', updateTimelineProgress, { passive: true });
+      window.addEventListener('resize', updateTimelineProgress, { passive: true });
+      updateTimelineProgress();
+
+      // 3. Subtle section reveal on scroll
+      var reveals = document.querySelectorAll('.reveal-section');
+      if ('IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.1 }
+        );
+        reveals.forEach(function (el) {
+          observer.observe(el);
+        });
+      } else {
+        reveals.forEach(function (el) {
+          el.classList.add('is-visible');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
