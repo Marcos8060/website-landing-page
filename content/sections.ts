@@ -42,7 +42,7 @@ export const theDay = {
   kicker: "Join Us",
   title: "The Wedding Day",
   date: "Sunday · 20 December 2026",
-  dressCode: { label: "Dress Code:", value: "Formal · Deep Wine, Gold & Earth Tones" }, // TODO: confirm
+  dressCode: { label: "Dress Code:", value: "Formal · Navy Blue, Beige & Burgundy" },
   mapLabel: "Get Directions",
   venues: [
     {
