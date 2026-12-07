@@ -3,7 +3,7 @@
 export const site = {
   title: "Roselyda & Marcos — 20 · 12 · 2026",
   description:
-    "The wedding story of Roselyda & Marcos. 20 December 2026, Mwangaza SDA Church, Komarock, with the reception at SOS Technical Training Institute, Buruburu. A story only God could write.",
+    "Join us for the wedding of Roselyda & Marcos. 20 December 2026, Mwangaza SDA Church, Komarock, with the reception at SOS Technical Training Institute, Buruburu. A story only God could write.",
 
   couple: {
     groom: "Marcos",
@@ -17,7 +17,7 @@ export const site = {
   location: "Nairobi · Kenya",
 
   hero: {
-    kicker: "The Wedding Story Of",
+    kicker: "The Wedding Of",
     tagline: "A story only God could write.",
     scrollCue: "Scroll Slowly",
     photo: {
