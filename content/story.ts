@@ -5,7 +5,7 @@ export type Chapter = {
   body: string;
   /** Which side of the timeline the text sits on (desktop). */
   side: "left" | "right";
-  /** Optional arched photo, shown on the opposite side. */
+  /** Arched photo, shown on the opposite side. */
   photo?: { name: PhotoName; alt: string; position?: string; zoom?: number };
   // TODO: add chapter years if wanted (e.g. year: "2019") — the design shows "Chapter 0X" only.
 };
@@ -31,15 +31,25 @@ export const chapters: Chapter[] = [
     title: "The Archives Encounter",
     side: "right",
     body: "Two years later, on an ordinary Monday morning near Archives in town, there she was, rushing to work. He knew her. She had no idea who he was. Stopping a stranger at 7:30 a.m. on a Monday to say “Hi, you don't know me but…” seemed like a great way to get reported. So he let her walk by. Again.",
+    photo: {
+      name: "story-02",
+      alt: "Rozzy and Marcos smiling at a café table by a window overlooking a busy city street",
+      position: "28% 50%",
+    },
   },
   {
     title: "The Call That Changed Everything",
-    side: "right",
+    side: "left",
     body: "Another year, a move to Ngong and zero sabbath sightings later, he finally found his courage and got her number from a mutual friend. He called. She didn't pick. (Painful.) Then she called back, and that moment still ranks as one of the best of his life. True to form, he went straight to the point and asked her out.",
+    photo: {
+      name: "story-03",
+      alt: "Rozzy in a blue print dress and Marcos in a striped shirt standing together in a warmly lit restaurant",
+      position: "50% 55%",
+    },
   },
   {
     title: "BigSquare, CBD",
-    side: "left",
+    side: "right",
     body: "Their first date. Good food, easy laughter and the start of something neither could quite explain. For the record, Rozzy needed a lot of convincing. But as a fast-talking Luo man, Marcos did not disappoint his ancestors.",
     photo: {
       name: "story-04",
@@ -50,19 +60,23 @@ export const chapters: Chapter[] = [
   },
   {
     title: "Doing It Right",
-    // Text on the right (design had it left) so this arch sits opposite Chapter 04's.
-    side: "right",
+    side: "left",
     body: "As their feelings grew, Marcos asked Rozzy to tell her mum about them before things went any further. Mum agreed to meet him, and he left with her blessing. Then, backed by two loyal friends, he went to meet Dad. Everything went well, and the families became one big circle of support.",
     photo: {
       name: "story-05",
-      alt: "Marcos seated on a garden ledge with Rozzy standing beside him, her arm around his shoulders",
-      position: "50% 28%",
+      alt: "Rozzy in a floral dress and Marcos in a checked shirt smiling together at an outdoor gathering on a sunny afternoon",
+      position: "60% 40%",
     },
   },
   {
     title: "The Proposal",
     side: "right",
     body: "One evening after work, Rozzy walked into what she thought was an ordinary dinner. Reservations had been made a week earlier. A violinist was playing. A “random” photographer was waiting. Then the staff marched out cheering with a cake, and her Luo man went down on one knee. She was shocked, confused and completely surprised. And yes, she said yes. As Marcos tells his friends: “Why court a lady who'll say no when you propose?”",
+    photo: {
+      name: "story-06",
+      alt: "Marcos in a leather jacket holding Rozzy in a long embrace on the night of the proposal, her ring visible on her hand",
+      position: "50% 40%",
+    },
   },
   {
     title: "Nyombo & Forever",

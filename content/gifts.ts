@@ -17,8 +17,8 @@ export const gifts = {
   mpesa: {
     lead: "Prefer to send a gift directly?",
     label: "M-Pesa",
-    number: "0716751302", // TODO: e.g. "0712 345 678" or a till number
-    name: "Marcos Otieno", // TODO: name the M-Pesa account is registered to
+    number: "0716 941 695", // TODO: e.g. "0712 345 678" or a till number
+    name: "Roselyda Owuor", // TODO: name the M-Pesa account is registered to
   },
 
   footerLink: "Gift wishes",

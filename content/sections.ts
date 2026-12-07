@@ -31,6 +31,11 @@ export const faithfulness = {
   kicker: "Our Testimony",
   title: "He Has Been Faithful",
   body: "From a quiet glance across a church, to a missed chance in town, to a phone call that was returned, every step was in God’s hands long before it was in ours. We committed our plans to Him, and He established them. Proverbs 16:3 isn’t just our verse. It’s our story.",
+  photo: {
+    name: "faithfulness",
+    alt: "Black and white close-up of Rozzy’s hand, engagement ring on her finger, resting over Marcos’s heart as they both smile",
+    position: "45% 45%",
+  } satisfies Photo,
 };
 
 export const theDay = {
@@ -45,6 +50,14 @@ export const theDay = {
   ],
   mapUrl: "https://www.google.com/maps/search/?api=1&query=Mwangaza+SDA+Church+Komarock+Nairobi",
   mapLabel: "Open Venue Map",
+  reception: {
+    eventLabel: "The Reception",
+    venue: "SOS Technical Training Institute",
+    where: "Buruburu, Nairobi",
+    // TODO: add a reception time here if wanted, e.g. where: "Buruburu, Nairobi · From 2:00 PM"
+    mapUrl: "https://www.google.com/maps/search/?api=1&query=SOS+Technical+Training+Institute+Buruburu+Nairobi",
+    mapLabel: "Open Reception Map",
+  },
 };
 
 export const galleryIntro = {
@@ -62,4 +75,12 @@ export const gallery: (Photo & { aspect: string })[] = [
   { name: "gallery-04", aspect: "3/4", position: "50% 40%", alt: "Marcos leaning on a railing in a wine blazer while Rozzy smiles behind him" },
   { name: "gallery-07", aspect: "4/5", position: "50% 40%", alt: "Rozzy holding Marcos’s arm from behind, both smiling in a flower garden" },
   { name: "gallery-08", aspect: "2/3", position: "50% 50%", alt: "Close-up of Rozzy and Marcos holding hands, her engagement ring on the hand resting on his arm" },
+  { name: "gallery-09", aspect: "3/4", position: "50% 30%", alt: "Marcos seated on a garden ledge with Rozzy standing beside him, her arm around his shoulders" },
+  { name: "gallery-10", aspect: "4/5", position: "50% 45%", alt: "Marcos in a striped sweater and Rozzy in a pink gown standing arm in arm in front of a hedge outside a family home" },
+  { name: "gallery-11", aspect: "2/3", position: "50% 50%", alt: "Rozzy in a red dress smiling beside a wooden Camellia Gardens signpost under a blue sky" },
+  { name: "gallery-14", aspect: "3/4", position: "50% 45%", alt: "Rozzy holding her bouquet beside Marcos on a sofa by a window over the city lights, on the night of the proposal" },
+  { name: "gallery-12", aspect: "4/3", position: "50% 50%", alt: "Rozzy and Marcos taking a selfie in front of the Camellia Gardens sign" },
+  { name: "gallery-15", aspect: "2/3", position: "50% 55%", alt: "Rozzy in a red dress standing on a quiet road lined with tea fields and tall trees" },
+  { name: "gallery-13", aspect: "4/5", position: "50% 40%", alt: "Rozzy hugging a bouquet of pink roses as Marcos stands close beside her in the restaurant" },
+  { name: "gallery-16", aspect: "3/4", position: "50% 55%", alt: "Rozzy posing with her hands on her hips at the roadside, green tea fields stretching behind her" },
 ];
