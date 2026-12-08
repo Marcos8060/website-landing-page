@@ -36,6 +36,6 @@ export const site = {
   footer: {
     thanks: "Thank you for walking this journey with us",
     hashtag: "#RozyAndMarcos2026",
-    credit: "Made with love by Marcos",
+    credit: "Designed and Developed by Marcos",
   },
 } as const;
