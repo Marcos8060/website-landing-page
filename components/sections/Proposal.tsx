@@ -2,7 +2,6 @@ import { proposal } from "@/content/sections";
 import { ArchFrame } from "@/components/ui/ArchFrame";
 import { Photo } from "@/components/ui/Photo";
 import { Reveal } from "@/components/ui/Reveal";
-import { Kicker } from "@/components/ui/SectionHeading";
 
 export function Proposal() {
   const { arch, wide, square } = proposal.photos;
@@ -10,7 +9,6 @@ export function Proposal() {
     <section id="proposal" className="bg-surface px-gutter-lg py-section-sm md:py-section-lg">
       <Reveal className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 lg:grid-cols-12">
         <div className="flex flex-col gap-5 lg:col-span-5">
-          <Kicker>{proposal.kicker}</Kicker>
           <h2 className="font-display text-display-lg-mobile text-balance text-on-surface md:text-display-lg">
             {proposal.titleLead} <span className="text-primary italic">{proposal.titleAccent}</span>
           </h2>

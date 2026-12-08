@@ -2,7 +2,7 @@
 
 export const momentsIntro = {
   kicker: "She Said · He Said",
-  title: "Favorite Moments",
+  title: "Favourite Moments",
 };
 
 export const moments = [
@@ -17,8 +17,8 @@ export const moments = [
   {
     heading: "Marcos remembers…",
     items: [
-      "I asked her to tell her parents about us, half expecting a “let me think about it.” Instead: an instant yes. No pause, no hesitation. That’s when I knew we had been writing the same story all along, just in different notebooks.",
-      "A random Monday morning in town. She was rushing to work; I was watching from a distance. I didn’t say a word, but something deep in me already knew: this one is worth pursuing.",
+      "Seeing her in her Master Guide uniform, leading the young ones with that mix of patience and firmness. I learnt two things that day: her heart for service runs deeper than any badge on that sleeve, and I will never win an argument about knots.",
+      "Taking her shopping and watching the procurement officer come out. Prices drop, sellers sweat, and I just stand there holding the bags, impressed and slightly afraid.",
       "Our nyombo. She stepped out in that stunning custom-made dress, and for one full second I genuinely didn’t recognise my own bride-to-be. Out of this world. Then came that warm smile, and just like that, I was home.",
     ],
   },

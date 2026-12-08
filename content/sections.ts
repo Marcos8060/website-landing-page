@@ -3,10 +3,10 @@ import type { PhotoName } from "@/lib/photos.generated";
 type Photo = { name: PhotoName; alt: string; position?: string; zoom?: number };
 
 export const proposal = {
-  kicker: "The Proposal",
   titleLead: "She said yes",
   titleAccent: "(obviously).",
-  body: "An ordinary dinner after work, a table booked a week in advance, a violinist mid-song, a “random” photographer, and a cake carried out by cheering staff. Then her Luo man went down on one knee, and the question took zero seconds to answer.",
+  // Chapter 06 tells the story; this section shows it, so the copy bridges rather than retells.
+  body: "You’ve read how it happened. Now see it: the bended knee, the ring, the roses, and the yes that followed. Some moments are simply too good to only tell.",
   photos: {
     arch: {
       name: "proposal-02",

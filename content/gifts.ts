@@ -6,7 +6,7 @@
 export const gifts = {
   id: "gift-wishes",
   heading: "Gift Wishes",
-  text: "Your presence is the greatest gift. If you’d like to bless us further as we set up our new home, here are a few ideas.",
+  text: "Your presence is the greatest gift. If you’d like to bless us further as we set up our new home, here’s our wish list.",
 
   wishList: {
     label: "Choose a gift",
