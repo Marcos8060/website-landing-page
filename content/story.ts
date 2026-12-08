@@ -20,7 +20,7 @@ export const chapters: Chapter[] = [
   {
     title: "The First Glance",
     side: "left",
-    body: "Fresh out of campus and crashing at a friend’s place in Kayole, Marcos chose Mwangaza SDA for the most spiritual of reasons: it was the closest church. Then, among the Ambassadors club, he noticed her. Calm. Graceful. Quietly decent in a way that made him sit up straight. But she was still young, and he was still jobless, so he made the wisest decision of his life: wait. Step one, get the job, Marcos. Step two, the girl.",
+    body: "Fresh out of campus and crashing at a friend’s place, Marcos chose Mwangaza SDA for the most spiritual of reasons: it was the closest church. Then, among the Ambassadors club, he noticed her. Calm. Graceful. Quietly decent in a way that made him sit up straight. But she was still young, and he was still jobless, so he made the wisest decision of his life: wait. Step one, get the job, Marcos. Step two, the girl.",
     photo: {
       name: "story-01",
       alt: "Rozzy smiling in her Master Guide uniform, yellow scarf and campaign hat, at a church youth camp",

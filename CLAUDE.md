@@ -44,7 +44,7 @@ Mood: elegant, warm, modern. Tone of copy: heartfelt, faith-centered, playful hu
 ## Content (keep all copy in /content so it's easy to edit)
 
 ### Our Story
-01 The First Glance — Fresh out of campus and crashing at a friend's place in Kayole, Marcos walked
+01 The First Glance — Fresh out of campus and crashing at a friend's place, Marcos walked
 into Mwangaza SDA simply because it was the closest church. There he noticed a calm, graceful young lady
 in the Ambassadors club. He was drawn to her calmness and decency, but she was still young and he was
 still jobless, so he made the wisest decision of his life: wait. Get the job first, Marcos. Then the girl.
