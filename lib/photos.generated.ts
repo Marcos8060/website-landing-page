@@ -130,7 +130,7 @@ export const photoMeta = {
     "src": "/photos/gallery-23.jpg",
     "width": 2448,
     "height": 3264,
-    "blurDataURL": "data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAACwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JaACdMoMzGEZB2jMZZfOOVSMfiP9AAPlO7oLLQYCd9gXWKCDU5Cpk0R/yVvw2DHY7Fo/e7E7lgWkGOQfJv++kFQwxJrBAREL2CGYqweK5fNPzwLpd4Mfp8H6J+1DViYIO+Jk1WrI6UZczH/p2QdlYXckoTy7GjzFMBMuS7/t/+QBYT2oLW6FACHJvAAAA"
+    "blurDataURL": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JaACdMoMljDaubsd7v2RD3ZRBwAD+cbutQYFcfpcayhQT4JbRsEeT37e6AZOVyiv/qp+IpmZhDcKjZZbv69IDREjNqlDzn07Va4iVzTkTjgQ5GZrE6iHcz+NjqsPpe2kCIzwhU9cZeCq/KxfJbsTrrMAAAA=="
   },
   "gallery-24": {
     "src": "/photos/gallery-24.jpg",

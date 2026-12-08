@@ -94,5 +94,5 @@ export const gallery: (Photo & { aspect: string })[] = [
   { name: "gallery-22", aspect: "4/3", position: "28% 50%", alt: "Rozy and Marcos smiling at a café table by a window overlooking a busy city street" },
   { name: "gallery-25", aspect: "4/5", position: "50% 35%", alt: "Rozy in a white top, hand on her hip, smiling on a sunny lawn" },
   { name: "gallery-21", aspect: "2/3", position: "50% 50%", alt: "Rozy in a red dress smiling in the foreground while Marcos watches from further down the garden path" },
-  { name: "gallery-23", aspect: "4/5", position: "50% 30%", alt: "Close-up selfie of Rozy beaming in her Master Guide uniform and yellow scarf" },
+  { name: "gallery-23", aspect: "4/5", position: "50% 30%", alt: "Close-up of Rozy smiling warmly in a black sleeveless top against a wooden door" },
 ];
