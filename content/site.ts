@@ -11,7 +11,7 @@ export const site = {
     monogram: "R & M",
   },
 
-  // TODO: confirm ceremony time. The countdown counts down to this moment (Africa/Nairobi, UTC+3).
+  // Ceremony start (10:00 AM). The countdown counts down to this moment (Africa/Nairobi, UTC+3).
   weddingDateISO: "2026-12-20T10:00:00+03:00",
   dateShort: "20 · 12 · 2026",
   location: "Nairobi · Kenya",
@@ -22,7 +22,7 @@ export const site = {
     scrollCue: "Scroll Slowly",
     photo: {
       name: "hero",
-      alt: "Rozzy laughing with her arms outstretched as Marcos holds her from behind on a balcony",
+      alt: "Rozy laughing with her arms outstretched as Marcos holds her from behind on a balcony",
       // Faces sit ~30% down the frame; keeps them in view on wide desktop crops.
       position: "50% 30%",
     },
@@ -35,6 +35,6 @@ export const site = {
 
   footer: {
     thanks: "Thank you for walking this journey with us",
-    hashtag: "#RozzyAndMarcos2026", // TODO: confirm hashtag
+    hashtag: "#RozyAndMarcos2026",
   },
 } as const;

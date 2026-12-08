@@ -1,7 +1,7 @@
 # Roselyda & Marcos — Wedding Story Website
 
 ## Goal
-A one-of-a-kind, editorial-style wedding landing page telling the story of Roselyda ("Rozzy") & Marcos
+A one-of-a-kind, editorial-style wedding landing page telling the story of Roselyda ("Rozy") & Marcos
 how God has been faithful, our occupations, and our favorite moments. Wedding: 20 December 2026,
 Mwangaza SDA Church, Komarock, Nairobi. Guests should be blown away by the design.
 Mood: elegant, warm, modern. Tone of copy: heartfelt, faith-centered, playful humor.
@@ -34,7 +34,7 @@ Mood: elegant, warm, modern. Tone of copy: heartfelt, faith-centered, playful hu
 2. Scripture: "Commit to the Lord whatever you do, and He will establish your plans." (Proverbs 16:3)
 3. Our Story: 7-chapter vertical timeline, gold line draws on scroll, alternating on desktop
 4. Meet the Couple: two arched portraits with names, occupations, witty bios
-5. Favorite Moments: "Rozzy remembers…" / "Marcos remembers…" quote cards (3 each)
+5. Favorite Moments: "Rozy remembers…" / "Marcos remembers…" quote cards (3 each)
 6. Proposal highlight: cinematic collage, "She said yes (obviously)."
 7. Faithfulness: testimony on wine background
 8. The Day: event card (date, time, venue, Google Maps link, dress code)
@@ -60,14 +60,14 @@ he finally found his courage and got her number from a mutual friend. He called.
 form, he went straight to the point and asked her out.
 
 04 BigSquare, CBD — Their first date. Good food, easy laughter and the start of something neither could
-quite explain. For the record, Rozzy needed a lot of convincing. But as a fast-talking Luo man, Marcos
+quite explain. For the record, Rozy needed a lot of convincing. But as a fast-talking Luo man, Marcos
 did not disappoint his ancestors.
 
-05 Doing It Right — As their feelings grew, Marcos asked Rozzy to tell her mum about them before things
+05 Doing It Right — As their feelings grew, Marcos asked Rozy to tell her mum about them before things
 went any further. Mum agreed to meet him, and he left with her blessing. Then, backed by two loyal
 friends, he went to meet Dad. Everything went well, and the families became one big circle of support.
 
-06 The Proposal — One evening after work, Rozzy walked into what she thought was an ordinary dinner.
+06 The Proposal — One evening after work, Rozy walked into what she thought was an ordinary dinner.
 Reservations had been made a week earlier. A violinist was playing. A "random" photographer was waiting.
 Then the staff marched out cheering with a cake, and her Luo man went down on one knee. She was shocked,
 confused and completely surprised. And yes, she said yes. As Marcos tells his friends: "Why court a
@@ -84,11 +84,11 @@ established them. Proverbs 16:3 isn't just our verse. It's our story.
 ### Meet the Couple
 - Marcos Ochieng Otieno, Software Engineer: "Builds systems for a living. Spent three years building
   up the courage to say hi."
-- Roselyda "Rozzy" Ayoo, Procurement Officer: "Professional negotiator. Which explains why it took
+- Roselyda "Rozy" Ayoo, Procurement Officer: "Professional negotiator. Which explains why it took
   Marcos so many words to close the deal."
 
 ### Placeholders (TODO — leave clearly marked)
-- Favorite moments: 3 from Marcos, 3 from Rozzy
+- Favorite moments: 3 from Marcos, 3 from Rozy
 - Wedding time, dress code, hashtag, chapter years
 - Photos go in /public/photos (8 professional shots); map hero, couple portraits, proposal, gallery
 

@@ -17,13 +17,13 @@ export const coupleIntro = {
 export const couple: [Person, Person] = [
   {
     name: "Roselyda",
-    nickname: "Rozzy",
-    fullName: "Roselyda “Rozzy” Ayoo",
+    nickname: "Rozy",
+    fullName: "Roselyda “Rozy” Ayoo",
     occupation: "Procurement Officer",
     bio: "Professional negotiator. Which explains why it took Marcos so many words to close the deal.",
     photo: {
       name: "rozzy-portrait",
-      alt: "Roselyda “Rozzy” Ayoo smiling warmly in a black cardigan, sunlit town softly blurred behind her",
+      alt: "Roselyda “Rozy” Ayoo smiling warmly in a black cardigan, sunlit town softly blurred behind her",
       position: "50% 35%",
     },
   },

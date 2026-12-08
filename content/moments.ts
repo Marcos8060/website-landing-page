@@ -7,7 +7,7 @@ export const momentsIntro = {
 
 export const moments = [
   {
-    heading: "Rozzy remembers…",
+    heading: "Rozy remembers…",
     items: [
       "The first time I met his mum, and the first time he met mine. Two introductions, two families leaning in, and somewhere between the greetings and the goodbyes, “us” quietly became “family.”",
       "A road trip beyond Kenya’s borders, all for a friend’s wedding. New roads, a new country, endless kilometres behind us, and somewhere along that long road it dawned on me: with him, even the journey feels like the destination.",

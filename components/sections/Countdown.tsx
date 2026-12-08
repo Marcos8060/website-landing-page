@@ -44,7 +44,8 @@ export function Countdown({ dateISO, label }: { dateISO: string; label: string }
       {UNITS.map(([key, unit]) => (
         <div key={key} className="flex flex-col items-center gap-1">
           <span
-            className="font-display text-headline-lg-mobile tabular-nums text-on-primary md:text-headline-lg"
+            // lining-nums: Cormorant's default old-style "1" reads like a capital "I".
+            className="font-display text-headline-lg-mobile tabular-nums lining-nums text-on-primary md:text-headline-lg"
             // Seconds change every tick; keep screen readers from announcing them.
             aria-hidden={key === "secs" ? true : undefined}
           >
