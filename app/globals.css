@@ -131,6 +131,7 @@
 @layer base {
   html {
     scroll-behavior: smooth;
+    color-scheme: only light; /* opt out of browser-forced dark modes (Samsung Internet, Chrome) */
   }
   body {
     @apply bg-surface text-on-surface font-body antialiased;
