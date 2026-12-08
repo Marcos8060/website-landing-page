@@ -23,6 +23,7 @@ export function Footer() {
           {gifts.footerLink}
         </a>
       </div>
+      <p className="mt-16 font-body text-body-sm text-on-surface-variant/70 md:mt-20">{site.footer.credit}</p>
     </footer>
   );
 }
